@@ -1,75 +1,34 @@
-# Nuxt Minimal Starter
+# Furkan’s Portfolio (Nuxt 3)
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+A text-first personal website that communicates backend engineering credibility. The project follows the non-negotiable rules in `docs/website-spec.md`, including the mandated Nuxt file layout and dual dark/light themes.
 
-## Setup
+## Project Purpose
+- Deliver a calm, documentary-style experience that highlights real production work.
+- Showcase Hero → Experience Snapshot → Selected Projects → How I Work → optional Writing → Footer in that exact order.
+- Provide a `/projects` index and `/projects/clearcheck` case study page with the required section sequences.
+- Support an accessible theme toggle that respects `prefers-color-scheme`, persists user choice, and swaps CSS variables through `data-theme`.
 
-Make sure to install dependencies:
+## Source Of Truth Files
+- `docs/website-spec.md` — visual system, layout rules, forbidden elements, and theme toggle requirements.
+- `docs/tasks.md` — ordered implementation checklist.
+- `docs/file-structure.md` — exact Nuxt directories/files; do not invent extra folders.
+- `docs/website-content.md` — canonical page content and toggles (e.g., optional writing section).
+
+## Local Development
+Install dependencies and run Nuxt in dev mode:
 
 ```bash
-# npm
 npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
 npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
-
-Build the application for production:
-
+### Production Build & Preview
 ```bash
-# npm
 npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
 npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
 ```
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+## Implementation Notes
+- Keep all design tokens (colors, typography, spacing) inside `assets/css/main.css`.
+- Pages may only compose the section components declared in `docs/file-structure.md`.
+- Before shipping, run through the tasks checklist to confirm accessibility, theme fidelity, and the absence of forbidden UI.
